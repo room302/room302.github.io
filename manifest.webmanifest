@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "302호의 메시지",
+  "short_name": "302호의 메시지",
+  "description": "하루에 한 편씩 열리는 7일짜리 공포 미스터리 퍼즐 게임",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1519",
+  "theme_color": "#0b1519",
+  "categories": [
+    "games",
+    "entertainment"
+  ],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icons/192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
